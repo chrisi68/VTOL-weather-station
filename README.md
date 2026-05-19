@@ -1,2 +1,2 @@
 # VTOL-weather-station
-Ferngesteuertes Tiltrotor-VTOL mit integrierter Wetterstation für alpine Einsätze. ESP32-Sensoren, MQTT/InfluxDB-Pipeline, eigene Visualisierungs-Webseite.
+Remote-controlled tiltrotor VTOL with integrated weather station for alpine operations. ESP32-based sensors, MQTT/InfluxDB pipeline, and a custom visualization website.
